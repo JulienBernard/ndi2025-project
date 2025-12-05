@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="" />
+        <meta name="author" content="" />
+        <title>Grayscale - Start Bootstrap Theme</title>
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <!-- Font Awesome icons (free version)-->
+        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+        <!-- Google fonts-->
+        <link href="https://fonts.googleapis.com/css?family=Varela+Round" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet" />
+        <!-- Core theme CSS (includes Bootstrap)-->
+        <link href="css/styles.css" rel="stylesheet" />
+    </head>
+    <body id="page-top">
+        <!-- Navigation-->
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
+            <div class="container px-4 px-lg-5">
+                <a class="navbar-brand" href="#page-top">La durabilité numérique est un mythe !</a>
+                <button class="navbar-toggler navbar-toggler-right" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                    Menu
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#about">Les faits !</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#projects">Devenir autonome ?</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#map-how">La Carte des Talents</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <!-- Masthead-->
+        <header class="masthead">
+            <div class="container px-4 px-lg-5 d-flex h-100 align-items-center justify-content-center">
+                <div class="d-flex justify-content-center">
+                    <div class="text-center">
+                        <h1 class="mx-auto my-0 text-uppercase">Le numérique ...</h1>
+                        <h2 class="text-white-50 mx-auto mt-2 mb-5">ne peut pas être durable.  Changeons !</h2>
+                        <a class="btn btn-primary" href="#projects">Comment devenir autonome ?</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <!-- About-->
+        <section class="about-section text-center" id="about">
+            <div class="container px-4 px-lg-5">
+                <div class="row gx-4 gx-lg-5 justify-content-center">
+                    <div class="col-lg-8">
+                        <h2 class="text-white mb-4">L'urgence de la durabilité numérique</h2>
+                        <p class="text-white-50">
+                            Le numérique, bien que indispensable à notre époque, cache des impacts environnementaux croissants, tels que la consommation d'énergie, la production de déchets électroniques et l'épuisement des ressources.
+							<br/><br/>
+							Face à cette réalité, il est essentiel de repenser nos pratiques pour préserver la planète.
+                        </p>
+                    </div>s
+                </div>
+                <img class="img-fluid" src="assets/img/broken-phone.png" alt="..." />
+            </div>
+        </section>
+        <!-- Projects-->
+        <section class="projects-section bg-light" id="projects">
+            <div class="container px-4 px-lg-5">
+                <!-- Featured Project Row-->
+                <div class="row gx-0 mb-4 mb-lg-5 align-items-center">
+                    <div class="col-xl-8 col-lg-7"><img class="img-fluid mb-3 mb-lg-0" src="assets/img/bg-masthead.jpg" alt="..." /></div>
+                    <div class="col-xl-4 col-lg-5">
+                        <div class="featured-text text-center text-lg-left">
+                            <h4>Vers une autonomie,<br/>locale durable</h4>
+                            <p class="text-black-50 mb-0">
+								En favorisant la réparation, le recyclage et l'éco-conception, nous pouvons développer des solutions locales et innovantes .
+								<br/><br />
+								Ces initiatives renforceront l'autonomie de nos territoires tout en promouvant une économie circulaire.
+							</p>
+                        </div>
+                    </div>
+                </div>
+				
+				<!-- Maps -->
+                <div class="row gx-0 mb-2 mb-lg-0 justify-content-center">
+					<div class="position-relative p-4 text-center text-muted bg-body border border-dashed rounded-4 mb-4" id="map-how">
+						<h1 class="text-body-emphasis">Votre voisin vous accompagne !</h1>
+						<p class="col-lg-6 mx-auto mb-4">
+							La Carte des Talents est un annuaire d'individus partageant leur connaissances pour vous accompagner dans votre transition.
+						</p>
+						<button class="btn btn-primary px-5 mb-2" type="button"><a class="nav-link" href="#map-list">
+							Découvrir la Carte des Talents
+						</a></button>
+						<button class="btn btn-secondary btn-sm px-5 mb-2" type="button"  data-bs-toggle="modal" data-bs-target="#modalRegister">
+							Ajouter mes compétences à la carte
+						</button>
+					</div>
+
+					<div id="map-list"></div>
+                    <div class="col-lg-6"><img role="button" class="img-fluid float-end" src="assets/img/map1.png" alt="map1" data-bs-toggle="modal" data-bs-target="#modalMap1" onmouseover="this.src='assets/img/map1hover.png'" onmouseout="this.src='assets/img/map1.png'" /></div>
+                    <div class="col-lg-6"><img role="button" class="img-fluid float-start" src="assets/img/map2.png" alt="map2" data-bs-toggle="modal" data-bs-target="#modalMap2" onmouseover="this.src='assets/img/map2hover.png'" onmouseout="this.src='assets/img/map2.png'" /></div>
+                    <div class="col-lg-6"><img role="button" class="img-fluid float-end" src="assets/img/map3.png" alt="map3" data-bs-toggle="modal" data-bs-target="#modalMap3" onmouseover="this.src='assets/img/map3hover.png'" onmouseout="this.src='assets/img/map3.png'" /></div>
+                    <div class="col-lg-6"><img role="button" class="img-fluid float-start" src="assets/img/map4.png" alt="map4" data-bs-toggle="modal" data-bs-target="#modalMap4" onmouseover="this.src='assets/img/map4hover.png'" onmouseout="this.src='assets/img/map4.png'" /></div>
+                </div>
+            </div>
+        </section>
+        <!-- Signup-->
+        <section class="signup-section" id="signup">
+        </section>
+        <!-- Contact-->
+        <section class="contact-section bg-black">
+            <div class="container px-4 px-lg-5">
+                <div class="row gx-4 gx-lg-5">
+                    <div class="col-md-6 mb-3 mb-md-0">
+                        <div class="card py-4 h-100">
+                            <div class="card-body text-center">
+                                <i class="fas fa-map-marked-alt text-primary mb-2"></i>
+                                <h4 class="text-uppercase m-0">Origine</h4>
+                                <hr class="my-4 mx-auto" />
+                                <div class="small text-black-50">
+									<a href="https://nird.forge.apps.education.fr/">La démarche NIRD</a>
+									<br/>
+									<a href="https://www.nuitdelinfo.com/">La Nuit de l'Info</a>
+								</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3 mb-md-0">
+                        <div class="card py-4 h-100">
+                            <div class="card-body text-center">
+                                <i class="fas fa-user text-primary mb-2"></i>
+                                <h4 class="text-uppercase m-0">Auteur</h4>
+                                <hr class="my-4 mx-auto" />
+                                <div class="small text-black-50">2025 - Crédit <a href="http://jibidev.fr">jibidev.fr</a></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Footer-->
+        <footer class="footer bg-black small text-center text-white-50"><div onclick="clearData()">Vider le LocalStorage</div></footer>
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="js/scripts.js"></script>
+		
+		<!-- Modal -->
+		<div class="modal fade" id="modalMap1" tabindex="-1" aria-labelledby="modalMap1" aria-hidden="true">
+		  <div class="modal-dialog">
+			<div class="modal-content">
+			  <div class="modal-header">
+				<h1 class="modal-title fs-5" id="exampleModalLabel">Zone Nord-Ouest</h1>
+			  </div>
+			  <div class="modal-body">
+				<div id="modalListMap1"></div>
+			  </div>
+			  <div class="modal-footer">
+				<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+			  </div>
+			</div>
+		  </div>
+		</div>
+		
+				<div class="modal fade" id="modalMap2" tabindex="-1" aria-labelledby="modalMap2" aria-hidden="true">
+		  <div class="modal-dialog">
+			<div class="modal-content">
+			  <div class="modal-header">
+				<h1 class="modal-title fs-5" id="exampleModalLabel">Zone Nord-Est</h1>
+			  </div>
+			  <div class="modal-body">
+				<div id="modalListMap2"></div>
+			  </div>
+			  <div class="modal-footer">
+				<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+			  </div>
+			</div>
+		  </div>
+		</div>
+		
+		<div class="modal fade" id="modalMap3" tabindex="-1" aria-labelledby="modalMap3" aria-hidden="true">
+		  <div class="modal-dialog">
+			<div class="modal-content">
+			  <div class="modal-header">
+				<h1 class="modal-title fs-5" id="exampleModalLabel">Zone Sud-Ouest</h1>
+			  </div>
+			  <div class="modal-body">
+				<div id="modalListMap3"></div>
+			  </div>
+			  <div class="modal-footer">
+				<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+			  </div>
+			</div>
+		  </div>
+		</div>
+		
+		<div class="modal fade" id="modalMap4" tabindex="-1" aria-labelledby="modalMap4" aria-hidden="true">
+		  <div class="modal-dialog">
+			<div class="modal-content">
+			  <div class="modal-header">
+				<h1 class="modal-title fs-5" id="exampleModalLabel">Zone Sud-Est</h1>
+			  </div>
+			  <div class="modal-body">
+				<div id="modalListMap4"></div>
+			  </div>
+			  <div class="modal-footer">
+				<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+			  </div>
+			</div>
+		  </div>
+		</div>
+		
+		<div class="modal fade" id="modalRegister" tabindex="-1" aria-labelledby="modalRegister" aria-hidden="true">
+		  <div class="modal-dialog">
+			<div class="modal-content">
+			<form id="inscriptionForm">
+			  <div class="modal-header">
+				<h1 class="modal-title fs-5" id="exampleModalLabel">Ajouter mes compétences à la carte</h1>
+			  </div>
+			  <div class="modal-body">
+				<div class="mb-3">
+					<label for="prenom" class="form-label">Votre prénom</label>
+					<input type="text" class="form-control" id="prenom" name="prenom" required>
+				</div>
+				<div class="mb-3">
+					<label for="ville" class="form-label">Votre ville</label>
+					<input type="text" class="form-control" id="ville" name="ville" required>
+				</div>
+				<div class="mb-3">
+					<label for="zone" class="form-label">Zone de France</label>
+					<select class="form-select" id="zone" name="zone" required>
+						<option value="">Sélectionner une zone</option>
+						<option value="1">Nord-Ouest</option>
+						<option value="2">Nord-Est</option>
+						<option value="3">Sud-Ouest</option>
+						<option value="4">Sud-Est</option>
+					</select>
+				</div>
+				<div class="mb-3">
+					<label class="form-label">Vos compétences</label>
+					<div class="form-check">
+						<input class="form-check-input" type="checkbox" id="bricoleur" name="tags">
+						<label class="form-check-label" for="bricoleur">Bricoleur</label>
+					</div>
+					<div class="form-check">
+						<input class="form-check-input" type="checkbox" id="technicien" name="tags">
+						<label class="form-check-label" for="technicien">Technicien</label>
+					</div>
+					<div class="form-check">
+						<input class="form-check-input" type="checkbox" id="reparateur" name="tags">
+						<label class="form-check-label" for="reparateur">Réparateur</label>
+					</div>
+					<div class="form-check">
+						<input class="form-check-input" type="checkbox" id="formateur" name="tags">
+						<label class="form-check-label" for="formateur">Formateur</label>
+					</div>
+				</div>
+			  </div>
+			  <div class="modal-footer">
+				<button type="submit" class="btn btn-primary" data-bs-dismiss="modal">Valider</button>
+				<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+			  </div>
+			</form>
+			</div>
+		  </div>
+		</div>
+		
+		<script>
+		document.getElementById('inscriptionForm').addEventListener('submit', function(e) {
+			e.preventDefault();
+
+			// Génération d'un ID unique
+			const id = Date.now().toString(36) + Math.floor(Math.random() * 1000000).toString(36);
+
+			// Récupération des valeurs
+			const zone = document.getElementById('zone').value;
+			const prenom = document.getElementById('prenom').value;
+			const ville = document.getElementById('ville').value;
+			const competences = Array.from(document.querySelectorAll('input[name="tags"]:checked'))
+				.map(checkbox => checkbox.id);
+
+			// Vérification des champs
+			if (!zone || !prenom || !ville) {
+				alert('Veuillez remplir tous les champs obligatoires');
+				return;
+			}
+
+			// Création de l'objet JSON
+			const data = {
+				id: id,
+				zone: zone,
+				prenom: prenom,
+				ville: ville,
+				competences: competences
+			};
+			
+			let keyStorageName = 'localDataForZone' + zone;
+
+			// Récupération des données existantes
+			let existingData = JSON.parse(localStorage.getItem(keyStorageName)) || [];
+			
+			// Ajout des nouvelles données
+			existingData.push(data);
+			
+			// Sauvegarde dans localStorage
+			localStorage.setItem(keyStorageName, JSON.stringify(existingData));
+			
+			// Reload data!
+			loadData(zone);
+		});
+		
+		function clearData() {
+			let keyStorageName = 'localDataForZone';
+			localStorage.removeItem(keyStorageName + '1');
+			localStorage.removeItem(keyStorageName + '2');
+			localStorage.removeItem(keyStorageName + '3');
+			localStorage.removeItem(keyStorageName + '4');
+			loadData(1);
+			loadData(2);
+			loadData(3);
+			loadData(4);
+			alert('LocalStorage cleared');
+		}
+		
+		function loadData(zoneId) {
+			let keyStorageName = 'localDataForZone' + zoneId;
+			const donnees = JSON.parse(localStorage.getItem(keyStorageName) || '[]');
+			let elementName = 'modalListMap' + zoneId;
+			const modalList = document.getElementById(elementName);
+			
+			if (donnees.length === 0) {
+				modalList.innerHTML = '<p>Aucune donnée enregistrée.</p>';
+				return;
+			}
+
+			// Création du HTML pour afficher les données
+			let html = '<ul class="list-group">';
+			donnees.forEach(participant => {
+				html += `
+					<li class="list-group-item">
+						<strong>${participant.prenom} (${participant.ville})</strong><br>
+						Compétences: ${participant.competences.join(', ')}
+					</li>
+				`;
+			});
+			html += '</ul>';
+
+			modalList.innerHTML = html;
+		}
+		
+		// Appeler la fonction pour charger les données
+		loadData(1);
+		loadData(2);
+		loadData(3);
+		loadData(4);
+
+		// Mettre à jour les données si nécessaire
+		window.addEventListener('storage', loadData(1));
+		window.addEventListener('storage', loadData(2));
+		window.addEventListener('storage', loadData(3));
+		window.addEventListener('storage', loadData(4));
+		</script>
+    </body>
+</html>
